@@ -24,9 +24,12 @@ diy一些一般不去diy但应该去diy的东东
 - 指南：建立有机的知识和行动之间的桥梁
 - diy：建立自主的个体和社区/社群/社会之间的桥梁（不只是为了自给自足）
 
+
+感谢706方荣的贡献使这一维基成为可能！
+
 ---
 
-#### 相关
+### 沿伸阅读
 
 1. [publiclab.org](http://publiclab.org/) 开源DIY硬件工具和环保行动的维基社群
 2. [zh.moegirl.org.cn](http://zh.moegirl.org.cn/) 万物皆可萌的维基
@@ -35,6 +38,3 @@ diy一些一般不去diy但应该去diy的东东
 5. [wiki.swarma.org](https://wiki.swarma.org) 集智百科：国内最早的研究人工智能、复杂系统的科学社区
 6. 各种 GitHub Lists
 
----
-
-感谢706方荣的贡献使这一维基成为可能！
