@@ -58,4 +58,10 @@ MD Files
 > 5. 互搭与内容多样性
 > 6. 独立的所有权：无论是微信还是微博，技术和平台注定会变化和消亡（还记得人人网吗），而花园独立于平台的长期存在。
 
-推荐阅读：https://maggieappleton.com/basb
+推荐阅读：
+
+https://maggieappleton.com/basb
+
+https://www.ribbonfarm.com/2020/02/24/a-text-renaissance/
+
+aggieappleton.com/garden-history
